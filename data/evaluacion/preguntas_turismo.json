@@ -1,0 +1,77 @@
+[
+  {
+    "pregunta": "¿Qué zona histórica puedo visitar en Cartagena?",
+    "fuente": "cartagena_colombia_travel.md",
+    "clave": "ciudad amurallada"
+  },
+  {
+    "pregunta": "¿Qué barrio recomienda conocer Colombia Travel en Cartagena?",
+    "fuente": "cartagena_colombia_travel.md",
+    "clave": "Getsemaní"
+  },
+  {
+    "pregunta": "¿Qué castillo puedo visitar en Cartagena?",
+    "fuente": "cartagena_colombia_travel.md",
+    "clave": "Castillo de San Felipe de Barajas"
+  },
+  {
+    "pregunta": "¿Qué museo puedo visitar en Bogotá?",
+    "fuente": "bogota_colombia_travel.md",
+    "clave": "museo del oro"
+  },
+  {
+    "pregunta": "¿Qué clase de piezas exhibe el Museo del Oro de Bogotá?",
+    "fuente": "bogota_colombia_travel.md",
+    "clave": "orfebrería prehispánica"
+  },
+  {
+    "pregunta": "¿Cómo se llama el recipiente para guardar cal que destaca el Museo del Oro?",
+    "fuente": "bogota_colombia_travel.md",
+    "clave": "poporo quimbaya"
+  },
+  {
+    "pregunta": "¿A qué cayo puedo ir en lancha desde San Andrés?",
+    "fuente": "san_andres_colombia_travel.md",
+    "clave": "Johnny Cay"
+  },
+  {
+    "pregunta": "¿Qué actividad puedo practicar para observar los arrecifes bajo el agua en San Andrés?",
+    "fuente": "san_andres_colombia_travel.md",
+    "clave": "buceo"
+  },
+  {
+    "pregunta": "¿Desde qué ciudad se puede iniciar una visita al Parque Tayrona?",
+    "fuente": "tayrona_colombia_travel.md",
+    "clave": "Santa Marta"
+  },
+  {
+    "pregunta": "¿Qué playa del Tayrona tiene un quiosco sobre una colina?",
+    "fuente": "tayrona_colombia_travel.md",
+    "clave": "Cabo San Juan"
+  },
+  {
+    "pregunta": "¿Qué localidades menciona Wikipedia para el avistamiento de ballenas en Uramba Bahía Málaga?",
+    "fuente": "regiones_turisticas_wikipedia.md",
+    "clave": "Juanchaco y Ladrilleros"
+  },
+  {
+    "pregunta": "¿A orillas de qué río se encuentra Leticia?",
+    "fuente": "regiones_turisticas_wikipedia.md",
+    "clave": "río Amazonas"
+  },
+  {
+    "pregunta": "¿Qué parque nacional menciona Wikipedia cerca de Leticia?",
+    "fuente": "regiones_turisticas_wikipedia.md",
+    "clave": "Amacayacu"
+  },
+  {
+    "pregunta": "¿Coinciden las opiniones de Tripadvisor sobre el costo de la entrada al Museo del Oro de Bogotá?",
+    "fuente": "museo_del_oro_tripadvisor.md",
+    "clave": "discrepan sobre el costo de la entrada"
+  },
+  {
+    "pregunta": "Según una reseña de Tripadvisor, ¿qué le ayudó a una persona a entender las piezas del Museo del Oro?",
+    "fuente": "museo_del_oro_tripadvisor.md",
+    "clave": "visita guiada"
+  }
+]

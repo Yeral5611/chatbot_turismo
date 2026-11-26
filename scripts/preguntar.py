@@ -27,15 +27,24 @@ if store.contar() == 0:
 
 llm = get_llm()
 pipeline = PipelineRAG(store, llm, k=cfg.top_k, umbral=cfg.umbral_similitud)
-respuesta = pipeline.responder(args.pregunta, filtro={"area": args.area} if args.area else None)
+filtro = {"area": args.area} if args.area else None
+respuesta = pipeline.responder(args.pregunta, filtro=filtro)
 
 print(f"Modelo: {getattr(llm, 'nombre', type(llm).__name__)}\n")
-print("Fragmentos recuperados:")
-for r in pipeline.store.buscar(args.pregunta, k=cfg.top_k):
-    marca = "✓" if r.score >= cfg.umbral_similitud else "✗ (bajo el umbral)"
-    print(f"  {r.score:5.2f} {marca}  {r.id}")
+if respuesta.resultados:
+    print("Documentos recuperados:")
+    for resultado in respuesta.resultados:
+        print(f"  {resultado.score:5.2f}  {resultado.id}")
 if args.ver_prompt and respuesta.prompt:
     print("\n----- PROMPT -----\n" + respuesta.prompt + "\n------------------")
 print(f"\nRespuesta:\n{respuesta.texto}")
 if respuesta.fuentes:
-    print(f"\nFuentes: {', '.join(respuesta.fuentes)}")
+    print("\nFuentes recuperadas:")
+    referencias = {}
+    for resultado in respuesta.resultados:
+        metadata = resultado.metadata
+        referencias.setdefault(metadata.get("fuente", resultado.id), metadata)
+    for fuente in respuesta.fuentes:
+        metadata = referencias[fuente]
+        detalles = [metadata[clave] for clave in ("origen", "confiabilidad", "url") if metadata.get(clave)]
+        print("  " + " | ".join([fuente, *detalles]))

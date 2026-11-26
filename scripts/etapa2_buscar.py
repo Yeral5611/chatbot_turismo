@@ -14,7 +14,7 @@ from rag.vector_store import ChromaVectorStore
 parser = argparse.ArgumentParser()
 parser.add_argument("consulta")
 parser.add_argument("-k", type=int, default=3)
-parser.add_argument("--area", default=None, help="rrhh | ti | finanzas | clientes")
+parser.add_argument("--area", default=None, help="Filtra por el valor de area en los documentos (por ejemplo, caribe)")
 args = parser.parse_args()
 
 cfg = get_config()
